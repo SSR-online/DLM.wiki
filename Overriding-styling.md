@@ -1,8 +1,8 @@
 To override the CSS (styling), you can add css files to the /public/css/themes/ directory. Any .css-file added here will be added as a <link> to the bottom of the <body>-element.
 
 Sample CSS for modifying colors:
-
-`/* Text */
+```
+/* Text */
 body,
 table th a,
 table th a:visited,
@@ -102,4 +102,4 @@ tbody tr {
 	background: red; /*$primary-color*/
 }
 
-` 
+```
