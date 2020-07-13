@@ -1,4 +1,4 @@
-To override the CSS (styling), you can add css files to the /public/css/themes/ directory. Any .css-file added here will be added as a <link> to the bottom of the <body>-element.
+To override the CSS (styling), you can add css files to the /public/css/themes/ directory. Any .css-file added here will be added as a `<link>` to the bottom of the `<body>`-element.
 
 Sample CSS for modifying colors:
 ```
