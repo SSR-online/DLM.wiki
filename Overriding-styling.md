@@ -1,6 +1,7 @@
 To override the CSS (styling), you can add css files to the /public/css/themes/ directory. Any .css-file added here will be added as a `<link>` to the bottom of the `<body>`-element.
 
-Sample CSS for modifying colors:
+Sample CSS for modifying colors. Add the contents of this code block to a text file named `mytheme.css`. Add this file to /public/css/themes/ and on reload (a force reload might be necessary) your new colours will show up. Please make sure proper contrast is maintained. To check contrast between color values, use a tool such as the [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/).
+
 ```
 /* Text */
 body,
